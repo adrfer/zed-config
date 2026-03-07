@@ -21,9 +21,10 @@
   "soft_wrap": "editor_width",
   "preferred_line_length": 100,
   "show_whitespaces": "selection",
+  "autosave": "on_focus_change",
   "format_on_save": "on",
 
-  // ── UI
+  // ── Panels
   "title_bar": {
     "show_project_items": false,
     "show_sign_in": false,
